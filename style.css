@@ -1,0 +1,183 @@
+/* Basic Reset & Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fafafa;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #4a7c59; /* A calming green color */
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header Styles */
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 20px;
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: #4a7c59;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav li {
+    margin-left: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 400;
+}
+
+nav a:hover {
+    color: #4a7c59;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), url('images/hero-background.jpg'); /* Use a soft image of hands, flowers, or a mother */
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 8rem 1rem 4rem; /* Extra top padding for fixed header */
+    margin-top: 60px; /* Offset for fixed header */
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.button {
+    display: inline-block;
+    background-color: #d8a48f; /* A warm, welcoming peach tone */
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #c88a74;
+}
+
+/* Sections */
+section {
+    padding: 5rem 0;
+}
+
+.about .about-content {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-direction: column; /* Stack on mobile */
+}
+@media (min-width: 768px) {
+    .about .about-content { flex-direction: row; } /* Side-by-side on desktop */
+}
+
+.profile-img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 50%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Services Section */
+.service-category {
+    margin-bottom: 3rem;
+}
+.service-category h3 {
+    color: #4a7c59;
+    border-bottom: 2px solid #e8e8e8;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.service-list {
+    list-style: none;
+}
+
+.service-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.service-name {
+    font-weight: 500;
+}
+
+.service-price {
+    color: #d8a48f; /* Using the peach color for prices */
+    font-weight: bold;
+}
+
+/* Contact Section */
+.contact {
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+.contact-info a {
+    color: #4a7c59;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    background-color: #4a7c59;
+    color: white;
+}
